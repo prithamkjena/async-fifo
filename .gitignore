@@ -1,0 +1,65 @@
+# Simulation outputs
+*.vcd
+*.vvp
+*.lxt
+*.fst
+
+# Waveform viewer files
+*.gtkw
+
+# Compiled simulation binaries
+a.out
+
+# Xilinx / Vivado
+*.jou
+*.log
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+.Xil/
+
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qpf
+*.qsf
+*.sof
+*.pof
+
+# Synopsys
+*.svf
+*.mr
+*.pvl
+*.syn
+csrc/
+simv
+simv.daidir/
+*.key
+*.vpd
+
+# Cadence
+xcelium.d/
+INCA_libs/
+*.shm/
+
+# ModelSim / QuestaSim
+work/
+transcript
+vsim.wlf
+modelsim.ini
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
